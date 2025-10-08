@@ -1,0 +1,9 @@
+{
+  "IndexPage": {
+    "title": "Willkommen bei Next.js i18n",
+    "description": "Dies demonstriert Internationalisierung mit next-intl. Ändern Sie die Sprache über das Dropdown-Menü oben."
+  },
+  "Navigation": {
+    "title": "Sprachwechsler"
+  }
+}
